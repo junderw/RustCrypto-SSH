@@ -57,6 +57,11 @@ impl SkEcdsaSha2NistP256 {
         self.flags
     }
 
+    /// Set flags.
+    pub fn set_flags(&mut self, flags: u8) {
+        self.flags = flags;
+    }
+
     /// Get FIDO/U2F key handle.
     pub fn key_handle(&self) -> &[u8] {
         &self.key_handle
@@ -146,6 +151,11 @@ impl SkEd25519 {
     /// Get flags.
     pub fn flags(&self) -> u8 {
         self.flags
+    }
+
+    /// Set flags.
+    pub fn set_flags(&mut self, flags: u8) {
+        self.flags = flags;
     }
 
     /// Get FIDO/U2F key handle.
